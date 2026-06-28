@@ -49,7 +49,16 @@ python server.py
 ```
 
 (процесс зависнет в ожидании stdio-сообщений — это нормально, остановите его
-Ctrl+C). Для полноценной проверки протокола используйте MCP Inspector:
+Ctrl+C).
+
+Чтобы проверить, что все 4 инструмента реально получают ответ от Ollama (без
+поднятия MCP-протокола), используйте смоук-тест:
+
+```bash
+python test_smoke.py
+```
+
+Для полноценной проверки протокола используйте MCP Inspector:
 
 ```bash
 npx @modelcontextprotocol/inspector python server.py
